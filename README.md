@@ -428,7 +428,7 @@ Found a bug or want to suggest improvements?
 **Ayush**
 
 - 🌐 Portfolio: 
-- 💼 LinkedIn: [@Rayush9119](https://www.linkedin.com/in/ayush9119/)
+- 💼 LinkedIn: [@ayush9119](https://www.linkedin.com/in/ayush9119/)
 - 🐙 GitHub: [@ayush-989](https://github.com/ayush-989)
 - 📧 Email: [ayush9189@gmail.com](mailto:ayush9189@gmail.com)
 

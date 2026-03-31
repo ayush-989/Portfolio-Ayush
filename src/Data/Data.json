@@ -44,105 +44,92 @@
             }
         ]
     },
-    "projects": [
-        {
-            "id": "pokeverse",
-            "title": "Pokeverse",
-            "category": "Real-Time Multiplayer Game Platform",
-            "badge": "Active",
-            "accent": "#22C55E",
-            "iconKey": "gamepad-2",
-            "highlights": [
-                "Designed a modular real-time game platform supporting multiple game types.",
-                "Implemented Pokémon Quiz as a pluggable game module (single-player & multiplayer).",
-                "Built real-time rooms, matchmaking, live events, and chat using WebSocket + STOMP.",
-                "Centralized OAuth2 authentication with JWT access and refresh tokens."
-            ],
-            "description": "Pokeverse is a real-time multiplayer game platform built to host multiple interactive games under a shared infrastructure.",
-            "tech": [
-                "Java",
-                "Spring Boot",
-                "Spring WebSocket",
-                "Spring Security",
-                "OAuth2",
-                "JWT",
-                "PostgreSQL",
-                "Redis",
-                "Next.js",
-                "React",
-                "Docker"
-            ],
-            "link": "",
-            "github": "https://github.com/Raunak7888/Pokeverse",
-            "images": [
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-01%20151405.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-01%20151448.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-01%20151717.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-01%20151936.png"
-            ]
-        },
+    "projects": 
+        [
+    {
+        "id": "shiksha-dakshaka",
+        "title": "Shiksha Dakshaka",
+        "category": "AI-Powered LMS / EdTech",
+        "badge": "Active",
+        "accent": "#22C55E",
+        "iconKey": "graduation-cap",
+        "highlights": [
+            "Built an AI-powered LMS with intelligent quiz generation using OpenAI API.",
+            "Implemented real-time features like live updates and interactions using Socket.io.",
+            "Designed offline attendance sync system for better reliability in low-network areas.",
+            "Integrated JWT-based authentication and gamification features for engagement."
+        ],
+        "description": "Shiksha Dakshaka is an AI-powered Learning Management System designed to enhance education through intelligent quizzes, real-time features, and gamified learning experiences.",
+        "tech": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Socket.io",
+            "OpenAI API",
+            "JWT",
+            "Tailwind CSS"
+        ],
+        "link": "",
+        "github": "https://github.com/ayush-989",
+        "images": []
+    },
 
-        {
-            "id": "hermes",
-            "title": "Hermes",
-            "category": "Real-Time Systems / WebSockets",
-            "badge": "Active",
-            "accent": "#7C7CFF",
-            "iconKey": "message_circle",
-            "highlights": [
-                "Implemented real-time 1:1 and group chat using WebSocket + STOMP.",
-                "JWT-based stateless authentication with Spring Security.",
-                "Supports image sharing, online/offline presence, and group management."
-            ],
-            "description": "A real-time web chat application enabling private messaging, group chats, and image sharing using WebSocket and REST APIs.",
-            "tech": [
-                "Java",
-                "Spring Boot",
-                "Spring WebSocket",
-                "JWT",
-                "MySQL",
-                "React",
-                "Vite",
-                "Docker"
-            ],
-            "link": "",
-            "github": "https://github.com/Raunak7888/Hermes",
-            "images": [
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-01%20173606.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-01%20174258.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-02%20191626.png"
-            ]
-        },
-        {
-            "id": "calculate",
-            "title": "Calculate",
-            "category": "Algorithms / Parsing",
-            "badge": "Active",
-            "accent": "#F59E0B",
-            "iconKey": "calculator",
-            "highlights": [
-                "Implemented expression parsing using tokenization and the shunting-yard algorithm.",
-                "Supports implicit multiplication and 50+ scientific functions and constants.",
-                "Evaluates expressions via stack-based postfix (RPN) execution with domain validation."
-            ],
-            "description": "A modular, stack-based scientific calculator that parses expressions, converts them to postfix notation, and evaluates results using classic compiler techniques.",
-            "tech": [
-                "Python",
-                "Shunting-Yard Algorithm",
-                "Postfix (RPN) Evaluation",
-                "Stack & Queue Data Structures"
-            ],
-            "link": "",
-            "github": "https://github.com/Raunak7888/Calculate",
-            "images": [
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-06%20005018.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-06%20005032.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-06%20005115.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-06%20005134.png",
-                "https://raw.githubusercontent.com/Raunak7888/images/refs/heads/main/Screenshot%202026-02-06%20005200.png"
-            ]
-        }
-    ],
+    {
+        "id": "apna-video-call",
+        "title": "Apna Video Call",
+        "category": "Real-Time Communication / WebRTC",
+        "badge": "Active",
+        "accent": "#7C7CFF",
+        "iconKey": "video",
+        "highlights": [
+            "Developed a real-time peer-to-peer video calling app using WebRTC.",
+            "Implemented signaling server using Socket.io for connection setup.",
+            "Achieved low-latency communication between users.",
+            "Handled media streams and session management in React."
+        ],
+        "description": "A real-time video calling application enabling peer-to-peer communication with low latency using WebRTC and Socket.io.",
+        "tech": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "WebRTC",
+            "Socket.io"
+        ],
+        "link": "",
+        "github": "https://github.com/ayush-989",
+        "images": []
+    },
+
+    {
+        "id": "gas-flow-management",
+        "title": "Gas Flow Management System",
+        "category": "Full Stack Application / Management System",
+        "badge": "Active",
+        "accent": "#F59E0B",
+        "iconKey": "database",
+        "highlights": [
+            "Built a full-stack gas cylinder booking and distribution system.",
+            "Implemented secure user authentication and role-based access flows.",
+            "Developed admin dashboard for managing bookings and operations.",
+            "Designed REST APIs for handling booking and user workflows."
+        ],
+        "description": "A full-stack application designed to streamline gas cylinder booking and distribution with user authentication and admin management features.",
+        "tech": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "JWT",
+            "REST APIs"
+        ],
+        "link": "",
+        "github": "https://github.com/ayush-989/Gas-Cylinder-App",
+        "images": []
+    }
+]
+    ,
     "skills": {
         "tech_types": ["Language", "Framework", "Database", "Tool", "Security"],
         "nodes": [
