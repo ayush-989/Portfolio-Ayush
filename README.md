@@ -57,7 +57,7 @@ Before you begin, ensure you have:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Raunak7888/Portfolio.git
+git clone https://github.com/ayush-989/Portfolio-Ayush.git
 cd Portfolio
 ```
 
@@ -166,9 +166,9 @@ Contains personal information and about section data:
 ```json
 {
   "hero": {
-    "firstName": "Raunak",
-    "secondName": "Yadav",
-    "email": "raunakyadav7888@gmail.com"
+    "firstName": "Ayush",
+    "secondName": "Tripathi",
+    "email": "ayush9189@gmail.com"
   },
   "heroSection": {
     "description": "Your professional tagline...",
@@ -407,11 +407,9 @@ npm run dev
 
 ---
 
-## 📄 License
 
-This project is open source under the **MIT License** – see [LICENSE](Licence.txt) file for details.
 
----
+
 
 ## 🤝 Contributing
 
@@ -466,4 +464,4 @@ Have questions or issues? Reach out:
 
 Everything's open source. Take it, build better.
 
-</div
+</div>
