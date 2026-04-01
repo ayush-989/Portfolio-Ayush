@@ -230,7 +230,7 @@
         "roadmap": {
             "shortTerm": ["Improve UI"],
             "midTerm": ["Add real-time tracking"],
-            "longTerm": ["Mobile app integration"]
+            
         }
     }
 }
